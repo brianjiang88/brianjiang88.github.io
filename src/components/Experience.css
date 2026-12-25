@@ -9,6 +9,7 @@
   .experience-card h1 { 
     font-family: "Courier New", Courier, monospace;
     text-align: center;
+    color: #000;
     font-weight: 900;
     padding-block-end: 0.5rem;
   }
