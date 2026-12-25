@@ -1,6 +1,6 @@
 import './Home.css';
 
-import profPic from '../assets/brian-aug-2026.jpg';
+import profPic from '../assets/brian-aug-2026.JPG';
 import instaIcon from '../assets/insta-icon-2.png';
 import linkedinIcon from '../assets/linkedin-icon.png';
 import ytIcon from '../assets/youtube-icon.png';
