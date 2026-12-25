@@ -1,7 +1,6 @@
-import React from 'react';
 import './Home.css';
 
-import profPic from '../assets/main-tower-stairs-4.PNG';
+import profPic from '../assets/brian-aug-2026.jpg';
 import instaIcon from '../assets/insta-icon-2.png';
 import linkedinIcon from '../assets/linkedin-icon.png';
 import ytIcon from '../assets/youtube-icon.png';
@@ -14,7 +13,7 @@ function Home() {
             <div className="profile-card">
             <div className="profile-pic">
                 <img src={profPic}/>
-                <p>Me in May 2025</p>
+                <p>Me in August 2026</p>
             </div>
             <div className="identity-text">
                 <h1> Brian Jiang </h1>

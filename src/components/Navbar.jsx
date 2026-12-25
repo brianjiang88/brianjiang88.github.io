@@ -1,4 +1,3 @@
-import React from 'react';
 import { NavLink } from "react-router";
 import './Navbar.css';
 
@@ -11,6 +10,8 @@ function Navbar() {
             <div className='navbar-links'>
                 <NavLink to='/experience'>Experience</NavLink>
                 <NavLink to='/notes'>Notes</NavLink>
+                <NavLink to='/projects'>Projects</NavLink>
+                <NavLink to='/research'>Research</NavLink>
             </div>
         </nav>
     )

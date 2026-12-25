@@ -1,4 +1,3 @@
-import React from 'react';
 import './Notes.css';
 
 function Notes() {
